@@ -1,0 +1,4 @@
+Hi
+git init
+git add <file name>
+git add .
